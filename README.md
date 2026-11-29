@@ -5,7 +5,7 @@
 [![Mac용 다운로드](docs/download-mac.svg)](https://github.com/kitesik/ChiiBar-releases/releases/latest/download/ChiiBar-macOS.zip)
 
 **[Mac용 다운로드](https://github.com/kitesik/ChiiBar-releases/releases/latest/download/ChiiBar-macOS.zip)** · 무료 · macOS 14 이상 · Apple Silicon / Intel  
-최신 버전 **0.6.16** · [업데이트 내용](https://github.com/kitesik/ChiiBar-releases/releases/latest)
+최신 버전 **0.6.17** · [업데이트 내용](https://github.com/kitesik/ChiiBar-releases/releases/latest)
 
 **[Windows 설치 파일](https://github.com/kitesik/ChiiBar-releases/releases/download/v0.6.16/ChiiBar-Windows-Setup-0.6.16.exe)** · **[Windows 압축 버전](https://github.com/kitesik/ChiiBar-releases/releases/download/v0.6.16/ChiiBar-Windows-0.6.16-x64.zip)** · Windows 10/11 64비트
 
@@ -24,7 +24,9 @@
 - 키보드·마우스로 활동하면 집을 키우는 에너지가 쌓여요.
 - 활동 **1시간마다 뽑기권 1장**. 새 친구를 만나요.
 - **산책가자!**를 누르면 친구가 바탕화면을 걸어요.
-- **토벌**에 친구들을 함께 보내요. 10분 뒤 성공한 친구마다 뽑기권 **2장**을 받아요.
+- Mac **일감**에서 친구들을 씰 붙이기나 제초에 보내요. 씰을 붙이면 머니를 벌고, 제초에 성공하면 뽑기권을 받아요.
+- Mac **상점**에서 간식을 사고 뽑기권과 중복 카드를 거래해요. 냉장고에서 친구에게 간식을 주면 일감에 도움이 돼요.
+- Windows **토벌**은 10분 뒤 성공한 친구마다 뽑기권 **2장**을 줘요.
 - Mac에서 오늘의 활동 **4시간** 달성 시 하루 한 번 **티켓 3개 + 240,000 XP**를 받아요.
 - 집은 **23단계**. 어디까지 갈지는 조금씩 알아가는 걸로.
 
