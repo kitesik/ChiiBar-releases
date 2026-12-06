@@ -5,7 +5,7 @@
 [![Mac용 다운로드](docs/download-mac.svg)](https://github.com/kitesik/ChiiBar-releases/releases/latest/download/ChiiBar-macOS.zip)
 
 **[Mac용 다운로드](https://github.com/kitesik/ChiiBar-releases/releases/latest/download/ChiiBar-macOS.zip)** · 무료 · macOS 14 이상 · Apple Silicon / Intel  
-최신 버전 **0.6.17** · [업데이트 내용](https://github.com/kitesik/ChiiBar-releases/releases/latest)
+최신 버전 **0.6.18** · [업데이트 내용](https://github.com/kitesik/ChiiBar-releases/releases/latest)
 
 **[Windows 설치 파일](https://github.com/kitesik/ChiiBar-releases/releases/download/v0.6.16/ChiiBar-Windows-Setup-0.6.16.exe)** · **[Windows 압축 버전](https://github.com/kitesik/ChiiBar-releases/releases/download/v0.6.16/ChiiBar-Windows-0.6.16-x64.zip)** · Windows 10/11 64비트
 
